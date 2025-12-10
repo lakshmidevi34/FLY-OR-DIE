@@ -1,0 +1,1 @@
+Fly or Die is a simple yet engaging 2D bird game built using Java and Swing. The player controls a bird that must fly between moving pipes without colliding, testing their timing and reflexes. The project demonstrates key concepts in Object-Oriented Programming (OOP), event-driven programming, and basic game physics.
